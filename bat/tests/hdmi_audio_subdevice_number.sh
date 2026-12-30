@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 #/*
 # * Copyright (C) 2013-2016 Intel Corporation

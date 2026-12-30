@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 #DBG="gdb --args "
 #DBG="strace"

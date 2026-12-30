@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 SCRIPT_VERSION=0.5.4
 CHANGELOG='https://www.alsa-project.org/alsa-info.sh.changelog'
